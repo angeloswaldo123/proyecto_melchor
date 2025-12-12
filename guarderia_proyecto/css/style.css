@@ -1,0 +1,263 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap');
+
+/* Variables de color */
+:root {
+    --color-cian: #00bcd4; /* Azul Cian solicitado */
+    --color-blanco: #ffffff;
+    --color-negro: #333333;
+    --color-fondo: #f4f4f4; /* Gris muy claro para fondo general */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-negro);
+    line-height: 1.6;
+}
+
+
+nav {
+    background-color: var(--color-negro);
+    padding: 1em 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    color: var(--color-blanco);
+    text-decoration: none;
+    padding: 0.8em 1.5em;
+    margin: 0 0.5em;
+    border-radius: 5px;
+    /* Transición para el efecto hover */
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+nav a:hover {
+    background-color: var(--color-cian);
+    transform: scale(1.05); /* Animación al pasar el ratón */
+}
+
+
+header.cian-header {
+    background-color: var(--color-cian);
+    color: var(--color-blanco);
+    padding: 3em 1em;
+    text-align: center;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.cian-header h1 {
+    font-size: 2.5em;
+    margin-bottom: 0.5em;
+    /* Animación del título al cargar */
+    animation: fadeInScale 1s ease-out;
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.cian-header p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.1em;
+}
+
+main {
+    max-width: 1200px;
+    margin: 2em auto;
+    padding: 0 1em;
+}
+
+.section-content {
+    background-color: var(--color-blanco);
+    padding: 2em;
+    margin-bottom: 2em;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.section-content h2 {
+    color: var(--color-cian);
+    border-bottom: 2px solid var(--color-fondo);
+    padding-bottom: 0.5em;
+    margin-bottom: 1em;
+}
+
+.image-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 1.5em;
+}
+
+.image-container img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    /* Transición para un efecto suave al cargar/interactuar */
+    transition: transform 0.5s ease-in-out;
+}
+
+
+.image-container img:hover {
+    transform: translateY(-5px) scale(1.02);
+}
+
+
+.form-container {
+    max-width: 400px;
+    margin: 5em auto;
+    padding: 2em;
+    background-color: var(--color-blanco);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.form-container h2 {
+    color: var(--color-cian);
+    margin-bottom: 1.5em;
+}
+
+.form-group {
+    margin-bottom: 1em;
+    text-align: left;
+    position: relative; /* Para el icono del ojo en JS */
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5em;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 0.8em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.btn {
+    width: 100%;
+    padding: 0.8em;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin-top: 1em;
+    /* Transición */
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn-primary {
+    background-color: var(--color-cian);
+    color: var(--color-blanco);
+}
+
+.btn-primary:hover {
+    background-color: #0097a7;
+    transform: translateY(-2px);
+}
+
+.link-secondary {
+    display: block;
+    margin-top: 1.5em;
+    color: var(--color-negro);
+    text-decoration: none;
+    /* Transición */
+    transition: color 0.3s ease;
+}
+
+.link-secondary:hover {
+    color: var(--color-cian);
+}
+
+/* Estilo para el botón de toggle de contraseña (JS) */
+.toggle-password {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    cursor: pointer;
+    color: var(--color-cian);
+    font-weight: bold;
+    user-select: none;
+}
+
+
+.profile-card {
+    max-width: 400px;
+    margin: 3em auto;
+    padding: 2em;
+    background-color: var(--color-blanco);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.profile-card img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--color-cian);
+    margin-bottom: 1em;
+}
+
+.profile-info p {
+    margin-bottom: 0.8em;
+    font-size: 1.1em;
+}
+
+.profile-info strong {
+    color: var(--color-cian);
+}
+
+
+
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: block;
+        margin: 0.5em 0;
+        text-align: center;
+    }
+
+    .cian-header h1 {
+        font-size: 1.8em;
+    }
+
+    .form-container, .profile-card {
+        margin: 2em 1em;
+        padding: 1.5em;
+    }
+}
